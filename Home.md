@@ -4,7 +4,7 @@
 	- 브랜치명 : `feature/이슈ID-개발내용`
 	- 생성 방식 : 이슈와 브랜치의 연동을 위해 Jira를 통해 브랜치를 생성한다.
 
-
+![Image](https://github.com/user-attachments/assets/be1318a0-b0f1-4b02-b1a5-a7e7cd141862)
 
 
 # 커밋 컨벤션
